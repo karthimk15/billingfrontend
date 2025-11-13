@@ -1,0 +1,87 @@
+.billing-container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 16px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .logout-btn {
+    background: crimson;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  
+  .logout-btn:hover {
+    background: darkred;
+  }
+  
+  .filters {
+    margin: 16px 0;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+  
+  .filters input, .filters button {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+  
+  .export-btn {
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .export-btn:hover {
+    background: #0056b3;
+  }
+  
+  .billing-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .billing-table th, .billing-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+  }
+  
+  .editing-row {
+    background-color: #fffae6;
+  }
+  
+  .edit-btn, .delete-btn, .update-btn, .cancel-btn {
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 2px;
+  }
+  
+  .edit-btn { background: #17a2b8; color: white; }
+  .delete-btn { background: #dc3545; color: white; }
+  .update-btn { background: #28a745; color: white; }
+  .cancel-btn { background: #6c757d; color: white; }
+  
+  .total-rate {
+    text-align: right;
+    margin-top: 15px;
+    font-size: 1.1em;
+    font-weight: bold;
+  }
+  
